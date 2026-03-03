@@ -1,0 +1,115 @@
+@font-face {
+    font-family: 'Vogue';
+    src: url('Vogue.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+   }
+   
+
+header {
+    text-align: center;
+    font-size: xx-large;
+    color: rgb(221, 130, 224);
+    
+}
+
+h1{
+    font-size: 80px;
+    text-decoration: underline;
+}
+
+body {
+    background-color: black;
+}
+
+video {
+    display: block;
+    margin: 0 auto;
+}
+
+h2{
+    font-size: 28px;
+    text-decoration: underline;
+    text-align: center;
+    color: rgb(221, 130, 224);
+    padding-top: 1.5%;
+}
+
+p{
+    color: white;
+    padding-left: 5%;
+    padding-right: 5%;
+    font-size: medium;
+}
+
+h3{
+    color: white;
+    padding-top: 1.5%;
+    padding-left: 10%;
+}
+
+.progress{
+    text-align: left;
+    text-decoration: underline;
+    color: rgb(221, 130, 224);
+    font-family: 30%;
+}
+
+ul{
+    color: white;
+    padding-left: 15%;
+}
+
+li{
+    padding-bottom: 0.5%;
+    padding-top: 0.5%;
+}
+
+.centre{
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+table{
+    width: 90%;
+}
+
+th{
+    color: white;
+    padding: 1%;
+    padding-left: 0.5%;
+    padding-right: 0.8% ; 
+}
+
+td{
+    color: white;
+    padding: 1%;
+    padding-left: 0.5%;
+    padding-right: 0.8% ;
+}
+
+a{
+    color: white;
+}
+
+.references{
+    text-align: center;
+    font-size: large ;
+    padding-bottom: 2%;
+}
+
+.References_container{
+    padding-bottom: 5%;
+}
+
+img.rotate {
+    padding-top: 5%;
+    padding-right: 5%;
+    padding-left: 5%;
+}
